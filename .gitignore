@@ -52,3 +52,29 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Node.js y Vue
+###################
+# Directorio de módulos de Node.js
+node_modules/
+dist/
+build/
+.cache/
+.eslintcache
+.vite/
+
+# Archivos de configuración de NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+.env
+.env.development
+.env.production
+
+# Archivos y directorios temporales
+###################
+*~
+*.swp
+*.bak
+_ReSharper.*/
